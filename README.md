@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hotel CRM — Acquire MVP (Laravel 12 + MySQL)
 
 ## Fitur
@@ -52,3 +53,6 @@ Atur SMTP pada `.env` untuk mengirim email sungguhan. Jalankan scheduler Laravel
 - Ketersediaan dihitung berdasarkan jumlah reservasi `pending`/`confirmed` yang tanggalnya tumpang tindih dibandingkan jumlah unit kamar. Perlu penguatan concurrency dan pengujian sebelum penggunaan operasional.
 - Data tamu digabung berdasarkan email. Tambahkan kebijakan privasi dan persetujuan penggunaan data sebelum deployment.
 - Ini paket source code, folder `vendor` tidak disertakan; `composer install` wajib dilakukan setelah extract.
+=======
+# Project-01-Crm-Software-
+>>>>>>> 835d30008bc638abfca8f7e7a978fcae5e49471f
